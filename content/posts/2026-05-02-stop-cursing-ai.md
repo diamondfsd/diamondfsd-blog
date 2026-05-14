@@ -3,7 +3,7 @@ title: 别再骂你的 Agent 了，Anthropic 最新研究表明，越骂智商�
 description: >-
   Anthropic 解释性团队 2026 年 4 月发布研究报告，揭示了一个令开发者警醒的事实：谩骂大模型正在诱发它的智力降级。本文从底层神经元视角解读情绪与智能的关系，并给出高效调优 Agent 的最佳实践。
 tags:
-  - AI Agent
+  - AI-Agent
   - Anthropic
   - 提示词工程
   - 大语言模型
